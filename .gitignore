@@ -216,3 +216,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project datasets
+data/raw/*
+data/processed/*
+
+# Keep the empty data folders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Large files and trained models
+models/
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.avi
+*.mkv
+*.h5
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Notebook temporary files
+.ipynb_checkpoints/
