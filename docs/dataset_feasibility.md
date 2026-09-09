@@ -1,71 +1,67 @@
 # MONROE-AStream Dataset Feasibility Check
 
-## Date
-
-September 2026
-
 ## Purpose
 
-The purpose of this check was to determine whether the MONROE-AStream dataset provides enough information to connect mobile-network measurements with video content.
-
-## Dataset Confirmed
-
-The MONROE MMSys 2018 video dataset was downloaded from Zenodo and extracted locally.
-
-The MONROE-AStream section contains:
-
-- Raw experiment results
-- Mobile-network metadata
-- Processed results
-- Visualization resources
+This check determined whether MONROE-AStream can connect video content, streaming performance and mobile-network measurements.
 
 ## Sample Experiment
 
-The first sample inspected was experiment `609986` from the `no-basic` group.
+Experiment `609986` was selected from the Norway Basic group.
 
-The experiment contains the following information:
+It used:
 
-- Video name: Big Buck Bunny
-- Streaming technology: DASH using MONROE-AStream
-- Adaptation algorithm: Basic
-- Node ID: 356
-- Network interface: op0
-- Mobile operator: Telia
-- Experiment timestamp
-- Runtime logs and experiment metadata
+- Big Buck Bunny video
+- Two-second DASH segments
+- Basic adaptation algorithm
+- Node 356
+- Interface op0
+- Telia Norway
 
-## Initial Finding
+## Streaming Records
 
-The experiment filename and JSON summary identify the exact video used during streaming. This confirms that video information can be connected with the corresponding experiment.
+The experiment archive contains:
 
-The next step is to inspect the detailed segment and buffer records to confirm whether individual two-second video segments can be matched with network measurements.
+- 37 video segments
+- A detailed DASH runtime log
+- A buffer CSV file
+- An experiment summary JSON file
 
-## Segment-Level Verification
+The runtime log records segment numbers, filenames, bitrates, sizes, download durations and absolute timestamps.
 
-Experiment `609986` contains a compressed archive with 41 files. These include 37 two-second Big Buck Bunny video segments, one AStream JSON file and one buffer CSV file.
+The buffer CSV contains playback time, buffer size, playback state, player action and bitrate. Its `EpochTime` represents elapsed experiment time rather than a full Unix timestamp.
 
-The AStream JSON file contains:
+## Network Records
 
-- Playback type
-- Segment information
-- Playback information
-- Video metadata
+The device-modem metadata contains:
 
-The buffer CSV contains:
+- Unix timestamps
+- Node and interface identifiers
+- Operator and frequency information
+- RSRP
+- RSRQ
+- RSSI
+- Cell and band information
 
-- Unix timestamp
-- Current playback time
-- Current buffer size
-- Playback state
-- Player action
-- Segment bitrate
+A total of 38 network records were found for Node 356 and interface op0 during the experiment period.
 
-The video files are numbered by segment, such as `bunny_2s1.m4s`, `bunny_2s2.m4s` and `bunny_2s3.m4s`. This provides a direct way to match visual features with individual streaming records.
+## Combined Sample
+
+All 37 downloaded video segments were matched with their nearest network measurements.
+
+The largest time difference between a segment record and its matched network record was 7.32 seconds.
+
+The combined sample contains:
+
+- Segment number and filename
+- Selected video bitrate
+- Segment size
+- Download duration
+- Estimated throughput
+- Operator, band and frequency
+- RSRP, RSRQ and RSSI
 
 ## Feasibility Decision
 
-The dataset is suitable for the proposed project.
+The dataset is suitable for the project.
 
-The exact video is identified, individual video segments are available, segment-level streaming information is recorded, and timestamps are available for connecting application records with mobile-network measurements.
-
-The visual-complexity component is therefore technically feasible.
+Video segments, streaming records and mobile-network measurements can be connected using timestamps. Visual-complexity features can later be extracted from the same numbered video segments and added to the combined data.
