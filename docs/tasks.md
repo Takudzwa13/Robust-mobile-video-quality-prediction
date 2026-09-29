@@ -13,14 +13,16 @@
 - [x] Match streaming and network data
 - [x] Complete data-quality checks
 - [x] Create the model-ready dataset
-- [x] Create an experiment-based train-test split
-- [x] Evaluate baseline methods
-- [x] Train a Decision Tree model
-- [x] Evaluate model performance
-- [x] Plot feature importance
-- [x] Complete the feature-group ablation study
+
 
 ## Current Tasks
+
+- [ ] Create an experiment-based train-test split
+- [ ] Evaluate baseline methods
+- [ ] Train a Decision Tree model
+- [ ] Evaluate model performance
+- [ ] Plot feature importance
+- [ ] Complete the feature-group ablation study
 
 - [ ] Test each streaming algorithm separately
 - [ ] Test different network operators
