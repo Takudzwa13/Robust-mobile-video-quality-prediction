@@ -1,0 +1,6 @@
+Model,Device,Prediction workers,Test rows,Median batch time (ms),Batch average per row (ms),Median single-row latency (ms),95th percentile single-row latency (ms),Trainable parameters,Trees,Total nodes,Total leaves,Timing scope
+CatBoost,CPU,1,4463,157.71689050001214,0.0353387610351808,2.170267499991496,7.795343899982754,,531.0,,132337.0,CatBoost prediction including internal input handling
+Decision Tree,CPU,1,4463,20.479166499967505,0.0045886548285833,9.17778249993262,13.748063149864716,,1.0,2653.0,1327.0,Preprocessing and class prediction
+Random Forest,CPU,1,4463,157.83875399995395,0.0353660663230907,30.33763600001293,37.54310670015001,,200.0,374190.0,187195.0,Preprocessing and class prediction
+TabM-inspired neural ensemble,CPU,1,4463,59.35359800014339,0.0132990360744215,9.467702499932784,12.366718050100184,17504.0,,,,"Preprocessing, tensor creation and class prediction"
+StreamContextNet,CPU,1,4463,34.95655599999736,0.0078325243110009,17.645086499896934,25.13118220015258,6340.0,,,,"Preprocessing, tensor creation and class prediction"

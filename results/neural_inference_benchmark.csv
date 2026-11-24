@@ -1,0 +1,2 @@
+Model,Device,Threads,Test rows,Batch repetitions,Median batch time (ms),Batch average per row (ms),Median single-row latency (ms),95th percentile single-row latency (ms),Total parameters,Trainable parameters,Timing scope,PyTorch version
+TabM-inspired neural ensemble,CPU,1,4463,30,59.35359800014339,0.013299036074421554,9.467702499932784,12.366718050100184,17504,17504,"Preprocessing, tensor creation and class prediction",2.14.1+cpu

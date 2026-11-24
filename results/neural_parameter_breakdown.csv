@@ -1,0 +1,9 @@
+Component,Parameters,Trainable
+input_scale,288,True
+input_bias,288,True
+output_weights,10240,True
+output_bias,160,True
+shared_network.0.weight,2304,True
+shared_network.0.bias,64,True
+shared_network.3.weight,4096,True
+shared_network.3.bias,64,True

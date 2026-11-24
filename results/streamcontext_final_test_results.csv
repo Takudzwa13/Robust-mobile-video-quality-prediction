@@ -1,0 +1,2 @@
+Model,Epochs,Trainable parameters,Accuracy (%),Macro F1 (%),Within one level (%),MAE (kbps),RMSE (kbps),Training time (s)
+StreamContextNet,249,6340,76.15953394577637,68.14489405023383,88.28142505041453,281.6968819179923,995.0538446954926,126.82017652100012

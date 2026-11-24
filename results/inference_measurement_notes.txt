@@ -1,0 +1,13 @@
+Prepared-input benchmark
+Device: Google Colab CPU
+Prediction workers: 1
+Test rows: 4463
+Maximum batch size: 512
+Warm-up full-test runs: 5
+Timed full-test runs: 30
+Single-row measurements: 100 selected test rows
+Reported statistics: median and single-row 95th percentile
+Excluded: file reading, model loading, preprocessing, tensor creation
+Included: prediction calls, class selection, output collection
+Earlier pipeline timings use different input preparation boundaries and batch sizes. Report them separately.
+Results describe this runtime, not mobile-device performance.

@@ -1,0 +1,2 @@
+Model,Device,Threads,Test rows,Batch repetitions,Median batch time (ms),Batch average per row (ms),Median single-row latency (ms),95th percentile single-row latency (ms),Trees,Total leaves,Saved model size (MB),CPU description,Available logical CPUs,CatBoost version
+CatBoost,CPU,1,4463,30,157.71689050001214,0.035338761035180855,2.170267499991496,7.795343899982754,531,132337,22.329916,x86_64,2,1.2.10

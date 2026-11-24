@@ -1,0 +1,13 @@
+Component,Parameters,Trainable
+streaming_branch.0.weight,512,True
+streaming_branch.0.bias,64,True
+streaming_branch.3.weight,2048,True
+streaming_branch.3.bias,32,True
+context_branch.0.weight,896,True
+context_branch.0.bias,32,True
+context_branch.3.weight,512,True
+context_branch.3.bias,16,True
+classifier.0.weight,1536,True
+classifier.0.bias,32,True
+classifier.3.weight,640,True
+classifier.3.bias,20,True

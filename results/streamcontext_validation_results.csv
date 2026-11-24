@@ -1,0 +1,2 @@
+Model,Best epoch,Epochs run,Best validation loss,Trainable parameters,Accuracy (%),Macro F1 (%),Within one level (%),MAE (kbps),RMSE (kbps),Training time including validation (s)
+StreamContextNet,249,250,0.7097228169441223,6340,72.1483942414175,64.89492200978326,86.37873754152824,386.2897242524917,1178.242627695776,92.05906906799987

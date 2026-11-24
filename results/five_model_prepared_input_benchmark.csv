@@ -1,0 +1,6 @@
+Model,Device,Prediction workers,Test rows,Maximum batch size,Batch repetitions,Median full-test time (ms),Batch average per row (ms),Median single-row latency (ms),95th percentile single-row latency (ms),Timing scope
+CatBoost,CPU,1,4463,512,30,111.07736799999657,0.024888498319515253,0.5186420000882208,0.6078783999555526,Prepared inputs to predicted classes; includes class selection and output collection
+Decision Tree,CPU,1,4463,512,30,4.972877500222239,0.0011142454627430516,0.35537249982553476,0.45400514993616503,Prepared inputs to predicted classes; includes class selection and output collection
+Random Forest,CPU,1,4463,512,30,428.97964650001086,0.09611912312346199,14.700437500096086,17.920088400182976,Prepared inputs to predicted classes; includes class selection and output collection
+Neural ensemble,CPU,1,4463,512,30,25.209320999692864,0.005648514676157935,0.17170100022667611,0.19256120008321884,Prepared inputs to predicted classes; includes class selection and output collection
+StreamContextNet,CPU,1,4463,512,30,3.2689889999346633,0.0007324644857572627,0.28870450000795245,0.39051655001003377,Prepared inputs to predicted classes; includes class selection and output collection

@@ -1,0 +1,2 @@
+Model,Device,Threads,Test rows,Batch repetitions,Median batch time (ms),Batch average per row (ms),Median single-row latency (ms),95th percentile single-row latency (ms),Total parameters,Trainable parameters,Timing scope,PyTorch version
+StreamContextNet,CPU,1,4463,30,34.95655599999736,0.007832524311000977,17.645086499896934,25.13118220015258,6340,6340,"Preprocessing, tensor creation and class prediction",2.14.1+cpu
